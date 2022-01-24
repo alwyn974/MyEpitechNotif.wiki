@@ -28,7 +28,7 @@ You will also need to change the `%NPM_PATH%` <br>
 
 ### Automatic script
 
-You can use the `install-service.sh` script to automatically create the service with the good path.
+You can use the [install-service.sh]() script to automatically create the service with the good path.
 
 It will clone the repository in the actual directory, and then replace all `%VARIABLE%` with the good path using `which`
 
