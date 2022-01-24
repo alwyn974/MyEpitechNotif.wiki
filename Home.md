@@ -1,7 +1,7 @@
 # Welcome to the MyEpitechNotif wiki!
 
-### Some tips for the program itself
+### Some tips for the program itself (WIP)
 
 ### Using Docker (WIP)
 
-### Using Service (systemd)
+### [Using Service (systemd)](https://github.com/alwyn974/MyEpitechNotif/wiki/Service-(systemd-systemctl))
