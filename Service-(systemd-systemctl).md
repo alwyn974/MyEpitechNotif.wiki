@@ -2,6 +2,8 @@
 
 You can setup a service using [systemd](https://doc.ubuntu-fr.org/systemd) to automatically start MyEpitechNotif.
 
+This service can only work if you are already logged and if all the necessary library are installed
+
 ## Creating the service
 Create a myepitechnotif.service file in **/etc/systemd/system/** with this data
 ```service
