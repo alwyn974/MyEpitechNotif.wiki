@@ -2,7 +2,7 @@
 
 You can use docker to launch MyEpitechNotif
 
-The docker can only work if the cookies.json already exists
+The docker can only work if the **cookies.json** already exists
 
 ## Starting docker
 
